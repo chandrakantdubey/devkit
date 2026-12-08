@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevKit — Everyday Developer Utilities</title>
+  <meta name="description" content="Local developer utilities for JSON, Base64, UUIDs, hashes, timestamps, URLs, JWT decoding, regular expressions, text inspection, and colors. Everything runs in the browser.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Skip to tool</a>
+  <div class="app">
+    <aside class="sidebar">
+      <header class="brand">
+        <p class="ascii" aria-hidden="true">&gt;_ ~/devkit</p>
+        <h1>DevKit</h1>
+        <p class="tagline">Everyday developer utilities</p>
+      </header>
+      <div class="nav-wrap">
+        <p class="section-label">Tools</p>
+        <nav id="tool-nav" class="nav" aria-label="Utilities" aria-orientation="vertical"></nav>
+      </div>
+      <div class="sidebar-foot">
+        <fieldset class="theme-picker">
+          <legend>Theme</legend>
+          <div class="theme-options">
+            <label><input type="radio" name="theme" value="dark"><span>Dark</span></label>
+            <label><input type="radio" name="theme" value="light"><span>Light</span></label>
+            <label><input type="radio" name="theme" value="system"><span>System</span></label>
+          </div>
+        </fieldset>
+        <p id="key-hint" class="hint">Keys 1–9 and 0 open a tool. Arrow keys move in the list.</p>
+        <p class="privacy">Inputs stay in this tab. Only the theme is saved on this device.</p>
+        <p class="credit">MLH Global Hack Week · Open Source Week 2026</p>
+        <p class="credit">Built with Grok Build</p>
+      </div>
+    </aside>
+    <main id="workspace" class="workspace" tabindex="-1">
+      <p class="boot">Loading DevKit…</p>
+      <noscript>
+        <p class="boot">DevKit needs JavaScript. When it runs, every utility stays in this browser and inputs are not saved.</p>
+      </noscript>
+    </main>
+  </div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

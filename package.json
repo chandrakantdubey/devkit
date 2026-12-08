@@ -1,0 +1,14 @@
+{
+  "name": "devkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Everyday developer utilities that run locally in the browser.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
